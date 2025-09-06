@@ -1,0 +1,9 @@
+COPY "user" FROM '/Users/ekaterinaparamonova/RiderProjects/WellSeen/UnitTests/data/users.csv' WITH CSV HEADER;
+COPY cinema FROM '/Users/ekaterinaparamonova/RiderProjects/WellSeen/UnitTests/data/cinemas.csv' WITH CSV HEADER;
+COPY movie FROM '/Users/ekaterinaparamonova/RiderProjects/WellSeen/UnitTests/data/movies.csv' WITH CSV HEADER;
+COPY hall FROM '/Users/ekaterinaparamonova/RiderProjects/WellSeen/UnitTests/data/halls.csv' WITH CSV HEADER;
+COPY seat FROM '/Users/ekaterinaparamonova/RiderProjects/WellSeen/UnitTests/data/seats.csv' WITH CSV HEADER;
+COPY session FROM '/Users/ekaterinaparamonova/RiderProjects/WellSeen/UnitTests/data/sessions.csv' WITH CSV HEADER;
+COPY session_seat FROM '/Users/ekaterinaparamonova/RiderProjects/WellSeen/UnitTests/data/session_seats.csv' WITH CSV HEADER;
+COPY ticket FROM '/Users/ekaterinaparamonova/RiderProjects/WellSeen/UnitTests/data/tickets.csv' WITH CSV HEADER;
+COPY booking FROM '/Users/ekaterinaparamonova/RiderProjects/WellSeen/UnitTests/data/bookings.csv' WITH CSV HEADER;

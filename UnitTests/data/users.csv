@@ -1,0 +1,6 @@
+id,name,birthday,login,password,role
+2c50ccf0-6530-4a07-ba98-7a4c4cea610a,User 1,1978-09-01,user1,Password123!,0
+eb5b675c-8e4d-4eef-a6ba-ef10c2924384,User 2,2006-03-25,user2,Password123!,2
+6f59d7db-1b97-4708-99d4-88396d389d36,User 3,1995-01-05,user3,Password123!,0
+fcda8bc1-1b8e-418b-aec5-2ffadf3e8997,User 4,1997-05-03,user4,Password123!,0
+dd43118c-bb35-469d-a132-70beadbb3b6e,User 5,1974-04-25,user5,Password123!,0
